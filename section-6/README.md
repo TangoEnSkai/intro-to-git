@@ -4,11 +4,11 @@
 
 Topics are:
 
-* Sing up to [GitHub](https://github.com/)
+* Sign up to [GitHub](https://github.com/)
   * [Join](https://github.com/join)
 * Adding a remote and pushing to origin
   * `git remote add origin <url>`
-    * `git remote add origin git@github.com:/intro-to-git.git`
+    * `git remote add origin git@github.com:<your-username>/intro-to-git.git`
   * `git push -u origin master`
 * To check the `remote` is successfully defined or not:
   * `git remote -v`
