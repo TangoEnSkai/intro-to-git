@@ -60,7 +60,7 @@ Note: When you checkout an earlier commit, you are now in a "`detached HEAD`" st
     - `git add example.txt`
     - `git commit -m "Create a file"` // the first commit
     - `echo "example message" >> example.txt` // write a message into the `txt` file
-      - if you want to check out it successfully writes the message, you may use `echo example.txt` and will see `example message` on your terminal right after you run the command.
+      - if you want to check that the message was written, use `cat example.txt` and will see `example message` on your terminal right after you run the command.
     - `git add -p example.txt` // add the changes
     - `git commit -m "Write a message"`
     - Thus, you get 2 commits
